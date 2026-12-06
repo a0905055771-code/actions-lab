@@ -32,3 +32,6 @@ test('throws error when dividing by zero', () => {
     message: 'Cannot divide by zero',
   });
 });
+test('divides zero by a non-zero number', () => {
+  assert.equal(divide(0, 5), 0);
+});
